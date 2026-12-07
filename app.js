@@ -1,10 +1,10 @@
 const pages = [
   { id: 'index', title: 'Úvod', href: 'index.html', icon: 'house' },
-  { id: 'o-projekte', title: 'O projektu', href: 'o-projekte.html', icon: 'info-circle' },
-  { id: 'riesenia', title: 'Řešení', href: 'riesenia.html', icon: 'signpost-split' },
+  { id: 'o-kancelari', title: 'O kanceláři', href: 'o-kancelari.html', icon: 'building' },
+  { id: 'sluzby', title: 'Služby', href: 'sluzby.html', icon: 'signpost-split' },
   { id: 'katalog', title: 'Katalog', href: 'katalog.html', icon: 'grid-3x3-gap' },
-  { id: 'planovac', title: 'Plánovač', href: 'planovac.html', icon: 'pencil-square' },
-  { id: 'kontakt', title: 'Další kroky', href: 'kontakt.html', icon: 'arrow-up-right-circle' }
+  { id: 'poptavka', title: 'Poptávka', href: 'poptavka.html', icon: 'pencil-square' },
+  { id: 'spoluprace', title: 'Spolupráce', href: 'spoluprace.html', icon: 'arrow-up-right-circle' }
 ];
 const currentPage = document.body.dataset.page;
 const current = pages.find(page => page.id === currentPage);
@@ -13,7 +13,7 @@ document.querySelector('#site-header').innerHTML = `
   <a class="skip-link" href="#obsah">Přeskočit na obsah</a>
   <header class="site-header">
     <nav class="navbar navbar-expand-lg navbar-dark container" aria-label="Hlavní navigace">
-      <a class="navbar-brand brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i class="bi bi-signpost-split"></i></span><span>CESTY <strong>PRO LIDI</strong><small>PRŮVODCE LEPŠÍ DOPRAVOU</small></span></a>
+      <a class="navbar-brand brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i class="bi bi-signpost-split"></i></span><span>SMĚR <strong>PROJEKT</strong><small>PROJEKTOVÁNÍ DOPRAVNÍCH STAVEB</small></span></a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Otevřít navigaci"><span class="navbar-toggler-icon"></span></button>
       <div class="collapse navbar-collapse" id="mainNavigation"><ul class="navbar-nav ms-auto">
         ${pages.map(page => `<li class="nav-item"><a class="nav-link${page.id === currentPage ? ' active' : ''}" ${page.id === currentPage ? 'aria-current="page"' : ''} href="${page.href}"><i class="bi bi-${page.icon}" aria-hidden="true"></i> ${page.title}</a></li>`).join('')}
@@ -23,10 +23,10 @@ document.querySelector('#site-header').innerHTML = `
 
 document.querySelector('#site-footer').innerHTML = `
   <footer class="site-footer"><div class="container"><div class="row g-4 align-items-start">
-    <div class="col-lg-5"><a class="footer-brand" href="index.html">CESTY <span>PRO LIDI</span></a><p class="mt-3 mb-0">Nápady pro bezpečnější cesty<br>a příjemnější ulice.</p></div>
-    <div class="col-6 col-lg-3"><strong>Prozkoumat</strong><ul class="footer-links"><li><a href="riesenia.html">Řešení</a></li><li><a href="katalog.html">Katalog opatření</a></li><li><a href="planovac.html">Plánovač záměru</a></li></ul></div>
-    <div class="col-6 col-lg-4"><strong>O projektu</strong><p class="mt-3 mb-0">Studentský informační projekt. Obsah nenahrazuje odborné posouzení.</p></div>
-  </div><div class="footer-bottom"><span>CESTY PRO LIDI / STUDENTSKÝ PROJEKT</span><a href="#obsah">Zpět na obsah <i class="bi bi-arrow-up" aria-hidden="true"></i></a></div></div></footer>`;
+    <div class="col-lg-5"><a class="footer-brand" href="index.html">SMĚR <span>PROJEKT</span></a><p class="mt-3 mb-0">Projektování dopravních staveb<br>od studie po autorský dozor.</p></div>
+    <div class="col-6 col-lg-3"><strong>Prohlédnout</strong><ul class="footer-links"><li><a href="sluzby.html">Projektové služby</a></li><li><a href="katalog.html">Přehled opatření</a></li><li><a href="poptavka.html">Připravit zadání</a></li></ul></div>
+    <div class="col-6 col-lg-4"><strong>Školní projekt</strong><p class="mt-3 mb-0">SMĚR PROJEKT je fiktivní značka vytvořená pro semestrální projekt. Nejde o skutečnou firmu ani nabídku projekčních služeb.</p></div>
+  </div><div class="footer-bottom"><span>SMĚR PROJEKT / SEMESTRÁLNÍ UKÁZKA</span><a href="#obsah">Zpět na obsah <i class="bi bi-arrow-up" aria-hidden="true"></i></a></div></div></footer>`;
 
 const breadcrumbs = document.querySelector('#breadcrumbs');
 if (breadcrumbs && current) {
@@ -35,7 +35,7 @@ if (breadcrumbs && current) {
 
 const form = document.querySelector('#projectForm');
 if (form) {
-  const storageKey = 'cesty-pre-ludi-draft-v1';
+  const storageKey = 'smer-projekt-draft-v1';
   const message = document.querySelector('#formMessage');
   const report = (text, error = false) => {
     message.className = `alert ${error ? 'alert-danger' : 'alert-success'} mt-3`;

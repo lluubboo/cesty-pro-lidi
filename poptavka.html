@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Připravte základní podklady pro zadání dopravní stavby. Ukázkový formulář ukládá data jen v prohlížeči.">
+  <title>Připravit zadání | SMĚR PROJEKT</title>
+  <link rel="icon" href="assets/site-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="vendor/bootstrap.min.css"><link rel="stylesheet" href="vendor/bootstrap-icons.min.css"><link rel="stylesheet" href="styles.css">
+  <script defer src="vendor/bootstrap.bundle.min.js"></script><script defer src="app.js"></script>
+</head>
+<body data-page="poptavka">
+  <div id="site-header"></div>
+  <main id="obsah">
+    <div class="page-head"><div class="container"><div id="breadcrumbs"></div><p class="section-kicker light">Příprava záměru</p><h1>Dobré zadání<br>pomáhá projektu.</h1><p>Sepište základní informace o místě, rozsahu a potřebách dopravní stavby.</p></div></div>
+    <section class="section-space"><div class="container"><div class="row g-5">
+      <div class="col-lg-4"><p class="section-kicker">Než začnete</p><h2>Podklady přehledně na jednom místě.</h2><p>Formulář slouží jako školní ukázka přípravy zadání dopravního projektu. Obsahuje prostor pro hlavní parametry, priority i související části stavby.</p><div class="info-panel"><i class="bi bi-shield-lock fs-3" aria-hidden="true"></i><h3 class="h5 mt-3">Uložení pouze v prohlížeči</h3><p class="mb-0">Návrh zůstává v místním úložišti tohoto prohlížeče. Nikam se neodesílá. Nezadávejte osobní, důvěrné ani skutečné kontaktní údaje.</p></div></div>
+      <div class="col-lg-8"><form id="projectForm" class="form-panel">
+        <h2 class="h4">Základní parametry projektu</h2><p class="text-secondary">Pole označená * jsou povinná.</p>
+        <div class="row g-3">
+          <div class="col-md-6"><label class="form-label" for="nazov">Název záměru *</label><input class="form-control" id="nazov" name="nazov" type="text" required maxlength="100" placeholder="Např. Úprava místní komunikace"></div>
+          <div class="col-md-6"><label class="form-label" for="obec">Obec nebo město *</label><input class="form-control" id="obec" name="obec" type="text" required maxlength="100" placeholder="Název obce"></div>
+          <div class="col-12"><label class="form-label" for="miesto">Ulice nebo lokalita</label><input class="form-control" id="miesto" name="miesto" type="text" maxlength="150" placeholder="Orientační označení řešeného území"></div>
+          <div class="col-md-6"><label class="form-label" for="typ">Typ stavby *</label><select class="form-select" id="typ" name="typ" required><option value="">Vyberte typ</option><option>Silnice nebo místní komunikace</option><option>Křižovatka nebo sjezd</option><option>Chodník nebo pěší trasa</option><option>Cyklotrasa nebo cyklostezka</option><option>Dopravní značení</option><option>Jiný dopravní záměr</option></select></div>
+          <div class="col-md-6"><label class="form-label" for="faze">Fáze přípravy</label><select class="form-select" id="faze" name="faze"><option value="">Vyberte fázi</option><option>Prvotní záměr</option><option>Studie a návrh variant</option><option>Příprava projektové dokumentace</option><option>Příprava realizace</option><option>Probíhající stavba</option></select></div>
+          <div class="col-md-6"><label class="form-label" for="termin">Předpokládaný termín</label><input class="form-control" id="termin" name="termin" type="date"></div>
+          <div class="col-md-6"><label class="form-label" for="rozpocet">Orientační rozpočtový rámec</label><div class="input-group"><input class="form-control" id="rozpocet" name="rozpocet" type="number" min="0" step="1000" placeholder="Volitelné"><span class="input-group-text">Kč</span></div></div>
+          <div class="col-md-6"><label class="form-label" for="delka">Přibližná délka úseku</label><div class="input-group"><input class="form-control" id="delka" name="delka" type="number" min="0" step="10" placeholder="Volitelné"><span class="input-group-text">m</span></div></div>
+          <fieldset class="col-12"><legend class="form-label">Hlavní priorita *</legend><div class="d-flex flex-wrap gap-3"><div class="form-check"><input class="form-check-input" type="radio" name="priorita" id="bezpecnost" value="Bezpečnost" required><label class="form-check-label" for="bezpecnost">Bezpečnost</label></div><div class="form-check"><input class="form-check-input" type="radio" name="priorita" id="pristupnost" value="Bezbariérovost"><label class="form-check-label" for="pristupnost">Bezbariérovost</label></div><div class="form-check"><input class="form-check-input" type="radio" name="priorita" id="plynulost" value="Plynulost"><label class="form-check-label" for="plynulost">Plynulost dopravy</label></div><div class="form-check"><input class="form-check-input" type="radio" name="priorita" id="udrzitelnost" value="Udržitelnost"><label class="form-check-label" for="udrzitelnost">Udržitelnost</label></div></div></fieldset>
+          <fieldset class="col-12"><legend class="form-label">Související části projektu</legend><div class="d-flex flex-wrap gap-3"><div class="form-check"><input class="form-check-input" type="checkbox" name="souvisejici" id="chodci" value="Chodníky"><label class="form-check-label" for="chodci">Chodníky</label></div><div class="form-check"><input class="form-check-input" type="checkbox" name="souvisejici" id="cyklisti" value="Cyklostezky"><label class="form-check-label" for="cyklisti">Cyklostezky</label></div><div class="form-check"><input class="form-check-input" type="checkbox" name="souvisejici" id="znaceni" value="Dopravní značení"><label class="form-check-label" for="znaceni">Dopravní značení</label></div><div class="form-check"><input class="form-check-input" type="checkbox" name="souvisejici" id="bezbarier" value="Bezbariérové úpravy"><label class="form-check-label" for="bezbarier">Bezbariérové úpravy</label></div></div></fieldset>
+          <div class="col-12"><label class="form-label" for="problem">Popis současného stavu nebo problému *</label><textarea class="form-control" id="problem" name="problem" rows="4" required maxlength="2000" placeholder="Popište místo a důvod připravovaného záměru."></textarea></div>
+          <div class="col-12"><label class="form-label" for="ciel">Požadovaný výsledek</label><textarea class="form-control" id="ciel" name="ciel" rows="3" maxlength="2000" placeholder="Jaký výsledek by měl projekt přinést?"></textarea></div>
+          <div class="col-12"><label class="form-label" for="poznamky">Další projektové podklady nebo poznámky</label><textarea class="form-control" id="poznamky" name="poznamky" rows="3" maxlength="2000"></textarea></div>
+        </div>
+        <div id="formMessage" class="mt-3" role="status" aria-live="polite"></div><div class="d-flex flex-wrap gap-2 mt-4"><button class="btn btn-danger btn-lg" type="submit"><i class="bi bi-save me-2" aria-hidden="true"></i>Uložit návrh</button><button class="btn btn-outline-dark" type="button" id="clearDraft">Vymazat uložený návrh</button></div>
+      </form><noscript><p class="alert alert-warning mt-3">Pro uložení návrhu zapněte JavaScript.</p></noscript></div>
+    </div></div></section>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>
