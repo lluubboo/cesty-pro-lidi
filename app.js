@@ -33,6 +33,16 @@ if (breadcrumbs && current) {
 }
 
 const form = document.querySelector('#projectForm');
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (entry.isIntersecting) { entry.target.classList.add('in'); observer.unobserve(entry.target); }
+  }), { threshold: 0.12 });
+  document.querySelectorAll('.feature-card, .service-mini, .timeline li, .info-panel, .form-panel, .table-wrap, .band .container').forEach((el, i) => {
+    el.classList.add('reveal');
+    el.style.setProperty('--d', `${(i % 3) * 80}ms`);
+    observer.observe(el);
+  });
+}
 if (form) {
   const storageKey = 'smer-projekt-draft-v1';
   const message = document.querySelector('#formMessage');
