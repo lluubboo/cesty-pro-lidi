@@ -10,7 +10,7 @@
   <rect x="65" y="148" width="330" height="260" fill="#eee" stroke="#555"/>
   <path d="M65 148 395 408 M395 148 65 408" stroke="#ccc"/>
   <rect x="82" y="175" width="245" height="95" fill="#fff" stroke="#888"/>
-  <text x="94" y="195" font-family="Arial" font-size="12">CAROUSEL / DOPRAVNÍ STAVBY</text><text x="94" y="218" font-family="Arial" font-size="16" font-weight="bold">PROJEKTUJEME CESTY</text>
+  <text x="94" y="195" font-family="Arial" font-size="12">CAROUSEL / DOPRAVNÍ STAVBY</text><text x="94" y="218" font-family="Arial" font-size="16" font-weight="bold">PROJEKTOVÁNÍ DOPRAVNÍCH STAVEB</text>
   <rect x="94" y="235" width="110" height="24" fill="#ccc"/><text x="100" y="252" font-family="Arial" font-size="11">NAŠE SLUŽBY</text>
   <text x="195" y="390" font-family="Arial" font-size="14">● ○ ○</text>
   <rect x="65" y="420" width="330" height="115" fill="#fff" stroke="#555"/>
@@ -20,5 +20,5 @@
   <rect x="65" y="690" width="330" height="135" fill="#eee" stroke="#555"/><text x="82" y="715" font-family="Arial" font-size="13">IKONA / KARTA 02</text><text x="82" y="740" font-family="Arial" font-size="16" font-weight="bold">Křižovatky a sjezdy</text><text x="82" y="764" font-family="Arial" font-size="12">Popis služby a odkaz</text>
   <rect x="65" y="835" width="330" height="135" fill="#eee" stroke="#555"/><text x="82" y="860" font-family="Arial" font-size="13">IKONA / KARTA 03</text><text x="82" y="885" font-family="Arial" font-size="16" font-weight="bold">Chodci a cyklisté</text><text x="82" y="909" font-family="Arial" font-size="12">Popis služby a odkaz</text>
   <rect x="65" y="980" width="330" height="145" fill="#ccc" stroke="#555"/><text x="82" y="1005" font-family="Arial" font-size="12">PŘÍPRAVA PROJEKTU</text><text x="82" y="1030" font-family="Arial" font-size="16" font-weight="bold">Výzva k zadání záměru</text><rect x="82" y="1050" width="145" height="35" fill="#fff" stroke="#555"/><text x="91" y="1072" font-family="Arial" font-size="12">PŘIPRAVIT ZADÁNÍ</text>
-  <rect x="65" y="1135" width="330" height="200" fill="#ddd" stroke="#555"/><text x="82" y="1160" font-family="Arial" font-size="14" font-weight="bold">PATIČKA</text><text x="82" y="1185" font-family="Arial" font-size="12">Fiktivní značka SMĚR PROJEKT</text><text x="82" y="1210" font-family="Arial" font-size="12">Odkazy na služby a katalog</text><text x="82" y="1235" font-family="Arial" font-size="12">Upozornění na školní ukázku</text><text x="82" y="1285" font-family="Arial" font-size="12">Odkaz zpět na obsah</text>
+  <rect x="65" y="1135" width="330" height="200" fill="#ddd" stroke="#555"/><text x="82" y="1160" font-family="Arial" font-size="14" font-weight="bold">PATIČKA</text><text x="82" y="1185" font-family="Arial" font-size="12">SMĚR PROJEKT</text><text x="82" y="1210" font-family="Arial" font-size="12">Odkazy na služby a katalog</text><text x="82" y="1235" font-family="Arial" font-size="12">Semestrální ukázka</text><text x="82" y="1285" font-family="Arial" font-size="12">Odkaz zpět na obsah</text>
 </svg>

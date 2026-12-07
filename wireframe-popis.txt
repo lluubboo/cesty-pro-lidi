@@ -1,11 +1,11 @@
 WIREFRAME ÚVODNÍ STRÁNKY SMĚR PROJEKT – MOBIL
 
-Nákres wireframe.svg zobrazuje úvodní stránku při šířce přibližně 360 px.
-1. Hlavička obsahuje fiktivní název kanceláře a rozbalovací navigaci.
-2. Carousel představuje zaměření kanceláře a odkazuje na její služby.
-3. Úvodní sekce shrnuje projektování dopravních staveb.
-4. Tři karty představují pozemní komunikace, křižovatky a pěší/cyklistickou dopravu.
-5. Zvýrazněná výzva vede k přípravě projektového zadání.
-6. Patička obsahuje navigaci a upozornění na fiktivní značku.
+Wireframe.svg: úvodní stránka na mobilu (šířka 360 px).
+1. Hlavička s názvem a rozbalovací navigací.
+2. Carousel se službami.
+3. Úvodní sekce.
+4. Tři karty: komunikace, křižovatky, pěší a cyklisté.
+5. Výzva k zadání projektu.
+6. Patička s odkazy.
 
-Na širších obrazovkách se karty a části patičky zobrazují vedle sebe.
+Na širších obrazovkách jsou karty a části patičky vedle sebe.

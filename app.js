@@ -24,8 +24,7 @@ document.querySelector('#site-header').innerHTML = `
 document.querySelector('#site-footer').innerHTML = `
   <footer class="site-footer"><div class="container"><div class="row g-4 align-items-start">
     <div class="col-lg-5"><a class="footer-brand" href="index.html">SMĚR <span>PROJEKT</span></a><p class="mt-3 mb-0">Projektování dopravních staveb<br>od studie po autorský dozor.</p></div>
-    <div class="col-6 col-lg-3"><strong>Prohlédnout</strong><ul class="footer-links"><li><a href="sluzby.html">Projektové služby</a></li><li><a href="katalog.html">Přehled opatření</a></li><li><a href="poptavka.html">Připravit zadání</a></li></ul></div>
-    <div class="col-6 col-lg-4"><strong>Školní projekt</strong><p class="mt-3 mb-0">SMĚR PROJEKT je fiktivní značka vytvořená pro semestrální projekt. Nejde o skutečnou firmu ani nabídku projekčních služeb.</p></div>
+    <div class="col-6 col-lg-3"><strong>Odkazy</strong><ul class="footer-links"><li><a href="sluzby.html">Projektové služby</a></li><li><a href="katalog.html">Přehled opatření</a></li><li><a href="poptavka.html">Připravit zadání</a></li></ul></div>
   </div><div class="footer-bottom"><span>SMĚR PROJEKT / SEMESTRÁLNÍ UKÁZKA</span><a href="#obsah">Zpět na obsah <i class="bi bi-arrow-up" aria-hidden="true"></i></a></div></div></footer>`;
 
 const breadcrumbs = document.querySelector('#breadcrumbs');
@@ -70,7 +69,7 @@ if (form) {
     }
     try {
       localStorage.setItem(storageKey, JSON.stringify(values));
-      report('Návrh byl uložen v tomto prohlížeči. Nebyl nikam odeslán.');
+      report('Návrh byl uložen.');
     } catch (error) {
       console.error('Návrh se nepodařilo uložit:', error);
       report('Návrh se nepodařilo uložit. Zkontrolujte dostupnost úložiště prohlížeče.', true);
